@@ -1,1 +1,1 @@
-# odin-landing-page
+Just a small project to show what ive learned in css/html so far 
