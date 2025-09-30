@@ -117,7 +117,7 @@ h2{
 /* */
 .quote-sec{
     background-color: #E5E7EB;
-    margin: 100px 0;
+    margin-top: 100px;
 }
 
 .quote{
@@ -141,4 +141,26 @@ h2{
     align-self: flex-end;
     font-weight: bold;
     font-size: 20px;
+}
+
+.sign-up{
+    margin: 100px 300px;
+    background-color: #3882F6;
+}
+
+.sign-content{
+    color: #E5E7EB;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 100px;
+}
+
+.big-button{
+    padding: 15px 35px;
+    color: #F9FAF8;
+    background-color: #3882F6;
+    border: 1px white solid;
+    border-radius: 20px;
 }
