@@ -28,10 +28,48 @@ a{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 0 200px;
+    margin: 0 300px;
 }
 
 .links{
     display: flex;
     gap: 24px;
+}
+
+/* This is the upper content */
+
+.upper-content{
+    display: flex;
+    margin: 0 300px;
+    padding: 50px 0;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.placeholder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    padding: 75px 200px;
+}
+
+h1{
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.subtext{
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.upper-button{
+    color: #F9FAF8;
+    background-color: #3882F6;
+    padding: 8px 20px;
+    border: 0;
+    border-radius: 20px;
 }
