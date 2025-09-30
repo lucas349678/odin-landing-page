@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i,900,900i');
+
+body{
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  This is the Header  */
+
+.page{
+    background: #1F2937;
+}
+
+h4{
+    color: white;
+}
+
+a{
+    text-decoration: 0;
+    color: gray;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 200px;
+}
+
+.links{
+    display: flex;
+    gap: 24px;
+}
