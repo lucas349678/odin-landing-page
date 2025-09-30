@@ -111,4 +111,34 @@ h2{
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-bottom: 48px;
+}
+
+/* */
+.quote-sec{
+    background-color: #E5E7EB;
+    margin: 100px 0;
+}
+
+.quote{
+    margin: 0 300px;
+    display: flex;
+    padding: 100px 0;
+    justify-content: center;
+}
+
+.inspiring{
+    display: flex;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    max-width: 600px;
+    justify-content: center;
+    align-items: center;
+}
+
+.author{
+    align-self: flex-end;
+    font-weight: bold;
+    font-size: 20px;
 }
